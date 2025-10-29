@@ -1,0 +1,204 @@
+/* ======= ESTILO GENERAL ======= */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(160deg, #D2C1B6 55%, #234C6A 90%);
+  color: #1B3C53;
+  overflow-x: hidden;
+}
+
+/* ======= ENCABEZADO ======= */
+header {
+  position: relative;
+  text-align: center;
+  padding: 100px 20px;
+  color: #D2C1B6;
+  background: 
+    linear-gradient(rgba(27, 60, 83, 0.7), rgba(27, 60, 83, 0.8)),
+    url("flyer.jpg") center/cover no-repeat;
+  background-attachment: fixed;
+  box-shadow: 0 0 30px rgba(27, 60, 83, 0.4);
+  border-bottom: 3px solid #D2C1B6;
+  overflow: hidden;
+}
+
+header h1 {
+  font-size: 2.6rem;
+  margin: 0;
+  text-shadow: 0 0 20px rgba(210, 193, 182, 0.7);
+  letter-spacing: 1px;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #f6eee8;
+  opacity: 0.95;
+}
+
+/* Eliminamos el flyer como elemento visible */
+.flyer {
+  display: none;
+}
+
+/* ======= NAVEGACIÓN ======= */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(210, 193, 182, 0.9);
+  backdrop-filter: blur(8px);
+  padding: 12px 30px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+nav ul li a {
+  color: #1B3C53;
+  text-decoration: none;
+  font-weight: 600;
+  position: relative;
+  transition: all 0.3s;
+}
+nav ul li a:hover,
+nav ul li a.activo {
+  color: #234C6A;
+}
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #234C6A;
+  transition: width 0.3s;
+}
+nav ul li a:hover::after {
+  width: 100%;
+}
+nav input[type="search"] {
+  border: 1px solid #234C6A;
+  border-radius: 20px;
+  padding: 6px 12px;
+  background-color: #f8f6f5;
+  color: #1B3C53;
+  transition: 0.3s;
+}
+nav input[type="search"]:focus {
+  box-shadow: 0 0 8px #456882;
+  outline: none;
+}
+nav input[type="submit"] {
+  background-color: #234C6A;
+  color: #D2C1B6;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+nav input[type="submit"]:hover {
+  background-color: #456882;
+}
+
+/* ======= CONTENIDO PRINCIPAL ======= */
+main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 30px;
+}
+
+/* ======= ARTÍCULO ======= */
+article {
+  flex: 3;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 25px;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(27, 60, 83, 0.25);
+  transition: 0.4s;
+}
+article:hover {
+  box-shadow: 0 0 30px rgba(27, 60, 83, 0.35);
+}
+article h2 {
+  color: #234C6A;
+  border-left: 6px solid #D2C1B6;
+  padding-left: 10px;
+  text-shadow: 0 0 5px rgba(210, 193, 182, 0.4);
+}
+article h3 {
+  color: #1B3C53;
+}
+.lista-plantel, .lista-clubs, .lista-documentos {
+  background-color: #EDE8E4;
+  padding: 15px;
+  border-radius: 8px;
+  list-style-type: square;
+  color: #1B3C53;
+}
+.video {
+  text-align: center;
+  margin: 20px 0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(35, 76, 106, 0.3);
+}
+
+/* ======= ASIDE ======= */
+aside {
+  flex: 1;
+  background: linear-gradient(135deg, #D2C1B6, #456882);
+  color: #1B3C53;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(27, 60, 83, 0.3);
+}
+aside h2 {
+  border-bottom: 2px solid #1B3C53;
+  padding-bottom: 5px;
+}
+aside ul {
+  list-style: none;
+  padding: 0;
+}
+aside ul li {
+  margin: 12px 0;
+}
+aside ul li a {
+  color: #1B3C53;
+  text-decoration: none;
+  transition: 0.3s;
+  font-weight: 600;
+}
+aside ul li a:hover {
+  color: #234C6A;
+  text-shadow: 0 0 6px #D2C1B6;
+}
+
+/* ======= PIE DE PÁGINA ======= */
+footer {
+  background-color: #234C6A;
+  color: #D2C1B6;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+  font-size: 0.9rem;
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.3);
+  border-top: 2px solid #D2C1B6;
+}
+footer p {
+  margin: 0;
+  letter-spacing: 1px;
+}
